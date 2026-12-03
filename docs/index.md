@@ -37,6 +37,7 @@ C++17, C++20, C++23, C++26 に関する情報を調査・提供します。
 - [TOMOAKI12345](https://github.com/TOMOAKI12345){:target="_blank"}
 - [CubeSoft, Inc.](https://www.cube-soft.jp/){:target="_blank"}
 - [おおやま](https://www.ise.ous.ac.jp/laboratory/t-oyama.html){:target="_blank"}
+- [ysaito](https://x.com/ysaito8015){:target="_blank"}
 
 #### Silver Sponsor
 - [sknjpn](https://x.com/sknjpn){:target="_blank"}
