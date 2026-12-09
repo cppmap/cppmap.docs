@@ -6,6 +6,8 @@ C++ の歩き方 Web サイトの改善、情報拡充に協力してくれた�
 
 <!-- ABC 順-->
 
+- [@ashwin31](https://github.com/ashwin31){:target="_blank"} さん
+    - [オンラインコンパイラ 情報提供](https://github.com/cppmap/cppmap.docs/pull/67)
 - [@cpp_akira](https://twitter.com/cpp_akira) さん
     - [オンライン資料 情報提供](https://github.com/cppmap/cppmap.docs/pull/16)
     - [国内の勉強会 記事加筆](https://github.com/cppmap/cppmap.docs/pull/24)
